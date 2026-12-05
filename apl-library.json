@@ -1,0 +1,20 @@
+{
+  "name": "peakrdl_regblock",
+  "package": "peakrdl-regblock",
+  "version": "1.0.0",
+  "title": "مكتبة peakrdl_regblock — مكتبة peakrdl_regblock للغة APL للغة APL",
+  "description": "مكتبة peakrdl_regblock للغة APL. كلمات عربية للغة APL تلف حزمة peakrdl_regblock.",
+  "entry": "peakrdl_regblock_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "peakrdl-regblock"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "peakrdl_regblock"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-peakrdl_regblock"
+}
